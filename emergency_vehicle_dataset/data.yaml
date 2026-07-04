@@ -1,0 +1,11 @@
+path: emergency_vehicle_dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 2
+
+names:
+  0: emergency_vehicle
+  1: non_emergency_vehicle

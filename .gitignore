@@ -1,0 +1,27 @@
+Notes.md
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Spyder
+.spyproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Notes
+Notes.md
